@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kar_c\\source\\repos\\Grafica-Usuarios\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9FBB8794-82E2-4D56-B2E9-68E7CF9F081E}|Grafica-Usuarios\\Grafica-Usuarios.csproj|c:\\users\\kar_c\\source\\repos\\grafica-usuarios\\grafica-usuarios\\models\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FBB8794-82E2-4D56-B2E9-68E7CF9F081E}|Grafica-Usuarios\\Grafica-Usuarios.csproj|solutionrelative:grafica-usuarios\\models\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FBB8794-82E2-4D56-B2E9-68E7CF9F081E}|Grafica-Usuarios\\Grafica-Usuarios.csproj|c:\\users\\kar_c\\source\\repos\\grafica-usuarios\\grafica-usuarios\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FBB8794-82E2-4D56-B2E9-68E7CF9F081E}|Grafica-Usuarios\\Grafica-Usuarios.csproj|solutionrelative:grafica-usuarios\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FBB8794-82E2-4D56-B2E9-68E7CF9F081E}|Grafica-Usuarios\\Grafica-Usuarios.csproj|c:\\users\\kar_c\\source\\repos\\grafica-usuarios\\grafica-usuarios\\wwwroot\\js\\porresponsable.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{9FBB8794-82E2-4D56-B2E9-68E7CF9F081E}|Grafica-Usuarios\\Grafica-Usuarios.csproj|solutionrelative:grafica-usuarios\\wwwroot\\js\\porresponsable.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FBB8794-82E2-4D56-B2E9-68E7CF9F081E}|Grafica-Usuarios\\Grafica-Usuarios.csproj|c:\\users\\kar_c\\source\\repos\\grafica-usuarios\\grafica-usuarios\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FBB8794-82E2-4D56-B2E9-68E7CF9F081E}|Grafica-Usuarios\\Grafica-Usuarios.csproj|solutionrelative:grafica-usuarios\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FBB8794-82E2-4D56-B2E9-68E7CF9F081E}|Grafica-Usuarios\\Grafica-Usuarios.csproj|c:\\users\\kar_c\\source\\repos\\grafica-usuarios\\grafica-usuarios\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FBB8794-82E2-4D56-B2E9-68E7CF9F081E}|Grafica-Usuarios\\Grafica-Usuarios.csproj|solutionrelative:grafica-usuarios\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FBB8794-82E2-4D56-B2E9-68E7CF9F081E}|Grafica-Usuarios\\Grafica-Usuarios.csproj|c:\\users\\kar_c\\source\\repos\\grafica-usuarios\\grafica-usuarios\\models\\tarea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FBB8794-82E2-4D56-B2E9-68E7CF9F081E}|Grafica-Usuarios\\Grafica-Usuarios.csproj|solutionrelative:grafica-usuarios\\models\\tarea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FBB8794-82E2-4D56-B2E9-68E7CF9F081E}|Grafica-Usuarios\\Grafica-Usuarios.csproj|c:\\users\\kar_c\\source\\repos\\grafica-usuarios\\grafica-usuarios\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9FBB8794-82E2-4D56-B2E9-68E7CF9F081E}|Grafica-Usuarios\\Grafica-Usuarios.csproj|solutionrelative:grafica-usuarios\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FBB8794-82E2-4D56-B2E9-68E7CF9F081E}|Grafica-Usuarios\\Grafica-Usuarios.csproj|c:\\users\\kar_c\\source\\repos\\grafica-usuarios\\grafica-usuarios\\wwwroot\\js\\porestado.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{9FBB8794-82E2-4D56-B2E9-68E7CF9F081E}|Grafica-Usuarios\\Grafica-Usuarios.csproj|solutionrelative:grafica-usuarios\\wwwroot\\js\\porestado.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FBB8794-82E2-4D56-B2E9-68E7CF9F081E}|Grafica-Usuarios\\Grafica-Usuarios.csproj|c:\\users\\kar_c\\source\\repos\\grafica-usuarios\\grafica-usuarios\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9FBB8794-82E2-4D56-B2E9-68E7CF9F081E}|Grafica-Usuarios\\Grafica-Usuarios.csproj|solutionrelative:grafica-usuarios\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PorResponsable.js",
+              "DocumentMoniker": "C:\\Users\\kar_c\\source\\repos\\Grafica-Usuarios\\Grafica-Usuarios\\wwwroot\\js\\PorResponsable.js",
+              "RelativeDocumentMoniker": "Grafica-Usuarios\\wwwroot\\js\\PorResponsable.js",
+              "ToolTip": "C:\\Users\\kar_c\\source\\repos\\Grafica-Usuarios\\Grafica-Usuarios\\wwwroot\\js\\PorResponsable.js",
+              "RelativeToolTip": "Grafica-Usuarios\\wwwroot\\js\\PorResponsable.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-16T20:52:39.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\kar_c\\source\\repos\\Grafica-Usuarios\\Grafica-Usuarios\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Grafica-Usuarios\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\kar_c\\source\\repos\\Grafica-Usuarios\\Grafica-Usuarios\\Models\\Usuario.cs",
+              "RelativeToolTip": "Grafica-Usuarios\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T20:32:21.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kar_c\\source\\repos\\Grafica-Usuarios\\Grafica-Usuarios\\Program.cs",
+              "RelativeDocumentMoniker": "Grafica-Usuarios\\Program.cs",
+              "ToolTip": "C:\\Users\\kar_c\\source\\repos\\Grafica-Usuarios\\Grafica-Usuarios\\Program.cs",
+              "RelativeToolTip": "Grafica-Usuarios\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T17:41:53.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Tarea.cs",
+              "DocumentMoniker": "C:\\Users\\kar_c\\source\\repos\\Grafica-Usuarios\\Grafica-Usuarios\\Models\\Tarea.cs",
+              "RelativeDocumentMoniker": "Grafica-Usuarios\\Models\\Tarea.cs",
+              "ToolTip": "C:\\Users\\kar_c\\source\\repos\\Grafica-Usuarios\\Grafica-Usuarios\\Models\\Tarea.cs",
+              "RelativeToolTip": "Grafica-Usuarios\\Models\\Tarea.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T17:04:22.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApplicationDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\kar_c\\source\\repos\\Grafica-Usuarios\\Grafica-Usuarios\\Models\\Data\\ApplicationDBContext.cs",
+              "RelativeDocumentMoniker": "Grafica-Usuarios\\Models\\Data\\ApplicationDBContext.cs",
+              "ToolTip": "C:\\Users\\kar_c\\source\\repos\\Grafica-Usuarios\\Grafica-Usuarios\\Models\\Data\\ApplicationDBContext.cs",
+              "RelativeToolTip": "Grafica-Usuarios\\Models\\Data\\ApplicationDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T17:02:13.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\kar_c\\source\\repos\\Grafica-Usuarios\\Grafica-Usuarios\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Grafica-Usuarios\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\kar_c\\source\\repos\\Grafica-Usuarios\\Grafica-Usuarios\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Grafica-Usuarios\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T16:58:56.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\kar_c\\source\\repos\\Grafica-Usuarios\\Grafica-Usuarios\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Grafica-Usuarios\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\kar_c\\source\\repos\\Grafica-Usuarios\\Grafica-Usuarios\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Grafica-Usuarios\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-10T16:56:02.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PorEstado.js",
+              "DocumentMoniker": "C:\\Users\\kar_c\\source\\repos\\Grafica-Usuarios\\Grafica-Usuarios\\wwwroot\\js\\PorEstado.js",
+              "RelativeDocumentMoniker": "Grafica-Usuarios\\wwwroot\\js\\PorEstado.js",
+              "ToolTip": "C:\\Users\\kar_c\\source\\repos\\Grafica-Usuarios\\Grafica-Usuarios\\wwwroot\\js\\PorEstado.js",
+              "RelativeToolTip": "Grafica-Usuarios\\wwwroot\\js\\PorEstado.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-10T16:51:57.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\kar_c\\source\\repos\\Grafica-Usuarios\\Grafica-Usuarios\\appsettings.json",
+              "RelativeDocumentMoniker": "Grafica-Usuarios\\appsettings.json",
+              "ToolTip": "C:\\Users\\kar_c\\source\\repos\\Grafica-Usuarios\\Grafica-Usuarios\\appsettings.json",
+              "RelativeToolTip": "Grafica-Usuarios\\appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-10T16:50:29.261Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/estilos.css" />
+    <title>Hotel Central</title>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <div class="navbar">
+      <!-- Para funcionalida de click event menú hamburguesa -->
+      <input type="checkbox" class="checkbox" id="click" hidden />
+
+      <!-- Sidebar -->
+      <div class="sidebar">
+        <!-- Se debe envolver todo el div de menu-icon dentro del label for="click"-->
+        <label for="click">
+          <div class="menu-icon">
+            <div class="line line-1"></div>
+            <div class="line line-2"></div>
+            <div class="line line-3"></div>
+          </div>
+        </label>
+        <ul class="social-icons-list">
+          <li>
+            <a href="#" class="social-link">
+              <i class="fab fa-facebook"></i>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="social-link">
+              <i class="fab fa-twitter"></i>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="social-link">
+              <i class="fab fa-instagram"></i>
+            </a>
+          </li>
+        </ul>
+
+        <div class="year">
+          <p>2024</p>
+        </div>
+      </div>
+      <!-- Cierra Sidebar -->
+      <!-- Navegación -->
+      <nav class="navigation">
+        <div class="navigation-header">
+          <h1 class="navigation-heading">Hotel Central</h1>
+          <form class="navigation-search">
+            <input
+              type="text"
+              class="navigation-search-input"
+              placeholder="Buscar..."
+            />
+            <button class="navigation-search-btn">
+              <i class="fas fa-search"></i>
+            </button>
+          </form>
+        </div>
+        <ul class="navigation-list">
+          <li class="navigation-item">
+            <a href="#inicio" class="navigation-link">Inicio</a>
+          </li>
+          <li class="navigation-item">
+            <a href="#empresa" class="navigation-link">Empresa</a>
+          </li>
+          <li class="navigation-item">
+            <a href="#habitaciones" class="navigation-link">Habitaciones</a>
+          </li>
+          <li class="navigation-item">
+            <a href="#testimonios" class="navigation-link">Testimonios</a>
+          </li>
+          <li class="navigation-item">
+            <a href="#footer" class="navigation-link">Contacto</a>
+          </li>
+        </ul>
+
+        <div class="copyright">
+          <p>
+            &copy; 2024. Hotel Central. Desarrollado por
+            <a href="https://render2web.com">render2web</a>
+          </p>
+        </div>
+      </nav>
+      <!-- Cierra Navegación -->
+    </div>
+    <!-- Cierra Navbar -->
+
+    <!-- Header -->
+    <header class="header" id="inicio">
+      <div class="brand">
+        <div>
+          <img src="img/logo.png" width="80" />
+        </div>
+        <h3 class="hotel-heading">Hotel Central</h3>
+      </div>
+
+      <div class="banner">
+        <h1 class="banner-heading">Bienvenido al Hotel Central</h1>
+        <p class="banner-paragraph">La mejor estadía para tí</p>
+        <button class="banner-button">Reservar</button>
+      </div>
+    </header>
+    <!-- Cierra Header -->
+
+    <!-- Empresa -->
+    <section class="empresa" id="empresa">
+      <div class="empresa-content">
+        <h1 class="empresa-heading">Empresa</h1>
+        <div class="underline">
+          <div class="small-underline"></div>
+          <div class="big-underline"></div>
+        </div>
+        <h3 class="sub-heading">Hotel Central</h3>
+        <p class="empresa-paragraph">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Molestiae
+          accusamus cum aspernatur facere debitis accusantium iusto nemo illo
+          itaque magnam. Debitis aut ea vero in dolores nostrum nemo, delectus
+          explicabo!
+        </p>
+        <button class="empresa-btn">
+          Leer más...
+          <i class="fas fa-angle-double-right btn-flecha"></i>
+        </button>
+      </div>
+      <div class="empresa-images">
+        <img src="img/empresa1.jpg" alt="" class="image image-1" />
+        <img src="img/empresa2.jpg" alt="" class="image image-2" />
+        <img src="img/empresa3.jpg" alt="" class="image image-3" />
+        <img src="img/empresa4.jpg" alt="" class="image image-4" />
+      </div>
+    </section>
+    <!-- Cierra Empresa -->
+
+    <!-- Habitaciones -->
+    <section class="rooms" id="habitaciones">
+      <div class="global-header">
+        <h1 class="global-heading">Habitaciones en el Hotel Central</h1>
+        <div class="underline">
+          <div class="small-underline"></div>
+          <div class="big-underline"></div>
+        </div>
+      </div>
+
+      <div class="rooms-wrapper-cards">
+        <div class="room-card">
+          <img src="img/habitaciones/habitacion1.jpg" alt="" class="room-img" />
+          <div class="room-card-content">
+            <h4 class="room-card-heading">Habitación Única</h4>
+            <p class="room-card-paragraph">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque,
+              dolores?
+            </p>
+            <p class="room-price">$120.00</p>
+            <button class="room-card-btn">
+              Reservar
+              <i class="fas fa-angle-double-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="room-card">
+          <img src="img/habitaciones/habitacion2.jpg" alt="" class="room-img" />
+          <div class="room-card-content">
+            <h4 class="room-card-heading">Habitación Doble</h4>
+            <p class="room-card-paragraph">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque,
+              dolores?
+            </p>
+            <p class="room-price">$320.00</p>
+            <button class="room-card-btn">
+              Reservar
+              <i class="fas fa-angle-double-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="room-card">
+          <img src="img/habitaciones/habitacion3.jpg" alt="" class="room-img" />
+          <div class="room-card-content">
+            <h4 class="room-card-heading">Habitación Especial</h4>
+            <p class="room-card-paragraph">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque,
+              dolores?
+            </p>
+            <p class="room-price">$500.00</p>
+            <button class="room-card-btn">
+              Reservar
+              <i class="fas fa-angle-double-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="room-card">
+          <img src="img/habitaciones/habitacion4.jpg" alt="" class="room-img" />
+          <div class="room-card-content">
+            <h4 class="room-card-heading">Habitación VIP</h4>
+            <p class="room-card-paragraph">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque,
+              dolores?
+            </p>
+            <p class="room-price">$800.00</p>
+            <button class="room-card-btn">
+              Reservar
+              <i class="fas fa-angle-double-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="rooms-btn-wrapper">
+        <button class="rooms-btn">Ver todas las habitaciones...</button>
+      </div>
+    </section>
+    <!-- Cierra Habitaciones -->
+
+    <!-- Testimonios -->
+    <section class="testimonios" id="testimonios">
+      <div class="global-header">
+        <h1 class="global-heading">Testimonios</h1>
+        <div class="underline">
+          <div class="small-underline"></div>
+          <div class="big-underline"></div>
+        </div>
+      </div>
+
+      <p class="testimonios-paragraph">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae
+        illum a hic tenetur doloremque. Facilis delectus molestiae repellat
+        perferendis! Ipsa?
+      </p>
+
+      <div class="testimonios-wrapper-card">
+        <div class="testimonio-card">
+          <div class="testimonio-wrapper-image">
+            <img
+              src="img/testimonios/cliente1.jpg"
+              alt="testimonio-imagen-1"
+              class="testimonio-image"
+            />
+          </div>
+          <div class="testimonio-info">
+            <h3 class="testimonio-fullname">Alexandra López</h3>
+            <p class="testimonio-paragraph-1">Excelente, Recomendado</p>
+            <p class="testimonio-paragraph-2">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti
+              iusto aut harum quo sapiente magnam nam ratione minus reiciendis.
+              A voluptates cupiditate tempore unde reprehenderit repellendus
+              voluptate distinctio, corrupti earum nihil, tenetur adipisci
+              officia illo inventore repellat voluptatum, dolores voluptatem
+              sint necessitatibus perspiciatis animi? Atque maxime eveniet fugit
+              autem natus.
+            </p>
+          </div>
+        </div>
+
+        <div class="testimonio-card">
+          <div class="testimonio-wrapper-image">
+            <img
+              src="img/testimonios/cliente2.jpg"
+              alt="testimonio-imagen-2"
+              class="testimonio-image"
+            />
+          </div>
+          <div class="testimonio-info">
+            <h3 class="testimonio-fullname">Jon Doe</h3>
+            <p class="testimonio-paragraph-1">Maravilloso</p>
+            <p class="testimonio-paragraph-2">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti
+              iusto aut harum quo sapiente magnam nam ratione minus reiciendis.
+              A voluptates cupiditate tempore unde reprehenderit repellendus
+              voluptate distinctio, corrupti earum nihil, tenetur adipisci
+              officia illo inventore repellat voluptatum, dolores voluptatem
+              sint necessitatibus perspiciatis animi? Atque maxime eveniet fugit
+              autem natus.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Cierre Testimonios -->
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+      <div class="main-part">
+        <div class="footer-list-wrapper">
+          <h3 class="footer-heading">Hotel Central</h3>
+          <ul class="footer-list">
+            <li class="footer-list-item">
+              <a href="#" class="footer-list-link">contacto@hotelcentral.com</a>
+            </li>
+            <li class="footer-list-item">
+              <a href="#" class="footer-list-link">Londres, Downtown</a>
+            </li>
+            <li class="footer-list-item">
+              <a href="#" class="footer-list-link">Tel: +235 338 774</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-list-wrapper">
+          <h3 class="footer-heading">Explorar</h3>
+          <ul class="footer-list">
+            <li class="footer-list-item">
+              <a href="#" class="footer-list-link"> Inicio </a>
+            </li>
+
+            <li class="footer-list-item">
+              <a href="#" class="footer-list-link"> Empresa </a>
+            </li>
+
+            <li class="footer-list-item">
+              <a href="#" class="footer-list-link"> Habitaciones </a>
+            </li>
+
+            <li class="footer-list-item">
+              <a href="#" class="footer-list-link"> Eventos </a>
+            </li>
+
+            <li class="footer-list-item">
+              <a href="#" class="footer-list-link"> Clientes </a>
+            </li>
+
+            <li class="footer-list-item">
+              <a href="#" class="footer-list-link"> Contacto </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="gallery">
+          <h3 class="footer-heading">Imágenes</h3>
+          <div class="gallery-images">
+            <div class="image-wrapper">
+              <img src="img/imagenes/imagen1.jpg" alt="" class="footer-image" />
+            </div>
+            <div class="image-wrapper">
+              <img src="img/imagenes/imagen2.jpg" alt="" class="footer-image" />
+            </div>
+            <div class="image-wrapper">
+              <img src="img/imagenes/imagen3.jpg" alt="" class="footer-image" />
+            </div>
+            <div class="image-wrapper">
+              <img src="img/imagenes/imagen4.jpg" alt="" class="footer-image" />
+            </div>
+          </div>
+        </div>
+
+        <div class="contact">
+          <h3 class="footer-heading">Contacto</h3>
+          <p>Suscríbete al Boletín</p>
+          <form class="footer-form">
+            <input
+              type="text"
+              class="footer-input"
+              placeholder="Ingresa tu email..."
+            />
+            <button class="footer-btn">Suscribirse</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="creator-part">
+        <div class="copyright-text">
+          <p>copyright &copy; 2024. Hotel Central</p>
+        </div>
+
+        <div class="text-right">
+          <p>
+            Desarrollado por <a href="https://render2web.com">render2web</a>
+          </p>
+        </div>
+      </div>
+    </footer>
+    <!-- Cierre Footer -->
+    <script src="js/main.js"></script>
+  </body>
+</html>
