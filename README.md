@@ -1,2 +1,2 @@
 # Proyectos_Web_Candy
-Recoleccion de diferentes proyectos
+Recoleccion de diferentes proyectos, que se realizaron durante los diferentes cursos de Udemy que fui tomando, a excepción de uno  que fue propio, que lleva por nombre "Grafica-Usuarios", este fue realizado durante mi servicio social en la Secretaria de Energía, se realizo mediante C++, consiste en realizar la medición del rendimiento de los colaboradores mostrando una gráfica y marcando las actividades en colores, rojo: No entregado, Amarillo: Pendiente y Verde: Entregado o Finalizado y tambien se genera un archivo en Excel que se puede descargar con los nombres de los colaboradores y la actividades. 
